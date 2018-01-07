@@ -1,8 +1,6 @@
-# Elixir Resources
-
 This is a small collection of good resources to learn Elixir/Erlang and the Phoenix (web framework). 
 
-## A note on Elixir/Erlang
+# On Elixir/Erlang
 
 I write "Elixir/Erlang" because as you'll soon learn, Elixir was built on the Erlang Virtual Machine ("The BEAM"). Elixir is byte-code compatible (it uses the same machine instructions) with Erlang, and thus the two can be used interchangeably. You'll often see Erlang modules/libraries referenced in Elixir like `:module.function()`. Because of this close relationship, many resources that apply to Erlang and the VM can also be used for Elixir.
 
@@ -14,7 +12,7 @@ The other big part of Elixir/Erlang is OTP. OTP used to stand for "Open Telecom 
 
 The other really cool thing about the BEAM VM is that it allows for effortless concurrency and parallelism. We can design our code to run on as many or as few processors and scale to the available resources. Because Elixir is a functional language that does not allow for mutable data, we can use **Tasks** and **Processes**, to offload things that can happen at the same time to other lightweight processes (the BEAM can have hundreds of thousands or millions of these) to be scheduled on other cores. Very powerful stuff.
 
-## Phoenix
+# Phoenix
 
 Phoenix is a web framework. It is highly modular, so you just get what you need, and nothing else. Don't need a database? Maybe no HTML templates? No problem. It's designed for highly concurrent applications and excels at [websocket][] handling. It provides structure for our projects (more like Django, less like Flask), but isolates its involvement to purely the web interface. There are a number of talks and blog posts you can find around the idea that "Phoenix is not your application". Phoenix is the web interface, and it calls into your application for processing when appropriate. 
 
@@ -25,6 +23,8 @@ The Phoenix documentation online is great, and the [library][] itself is an exam
 [websocket]: https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API
 [Plug]: https://github.com/elixir-plug/plug
 [library]: https://github.com/phoenixframework/phoenix
+
+# Resources 
 
 ## Online (free) resources
 * [Elixir homepage](https://elixir-lang.org/)
