@@ -39,3 +39,36 @@ The Phoenix documentation online is great, and the [library][] itself is an exam
   - Sasa Juric is a super sharp Elixir/Erlang developer. His [Solid Ground](https://www.youtube.com/watch?v=5SbWapbXhKo) talk he did for Elixir Daze 2017 is well worth the 30 mins. A good overview of what makes Elixir/Erlang special.
 
 * The Little Book of Elixir and OTP – Benjamin Tan – More details on OTP. Expects you to know Elixir.
+
+
+## Mix Cheatsheet
+
+Some commonly used commands for managing your Elixir/Phoenix application with `mix`:
+
+* See all defined routes:
+  
+    `$ mix phx.routes`
+
+* Run your tests
+  
+    `$ mix test`
+
+* Run the Phoenix backend (development mode - changes are detected and recompiled on the fly)
+  
+    `$ mix phx.server`
+
+* Fetch and compile project dependencies:
+
+    `$ mix deps.get`
+
+* Compile the application
+
+    `$ mix compile`
+
+* See if your packages (as defined in `mix.exs`) are out of date:
+
+    `$ mix hex.outdated`
+
+* Compile app and drop into the IEx shell:
+
+    `$ iex -S mix`
