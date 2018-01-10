@@ -1,4 +1,4 @@
-This is a small collection of good resources to learn Elixir/Erlang and the Phoenix (web framework). 
+This is a brief introduction to Elixir/Erlang and and the Phoenix (web framework). Also includes a small collection of good learning resources.
 
 # On Elixir/Erlang
 
@@ -40,6 +40,10 @@ The Phoenix documentation online is great, and the [library][] itself is an exam
 
 * The Little Book of Elixir and OTP – Benjamin Tan – More details on OTP. Expects you to know Elixir.
 
+## Elixir Practice
+
+* [Etudes for Elixir](http://chimera.labs.oreilly.com/books/1234000001642) - free O'Reilly book with exercises that teach you how to write idiomatic Elixir.
+* [exercism.io](http://exercism.io/) - practice problems you download and submit with a CLI client. After completing and submitting an exercise, you can view others' solutions to the same problems.
 
 ## Mix Cheatsheet
 
